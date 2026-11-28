@@ -4,11 +4,11 @@ layout: default
 
 ## Ya disponible
 
-Estas funciones están implementadas en Asentiq 0.4.1. Su uso depende del asistente y de los documentos y datos que aporte el gestor.
+Estas funciones están implementadas en Asentiq 0.7.2. Su uso depende del asistente y de los documentos y datos que aporte el gestor. Detalle de cada versión: [novedades](https://github.com/dienomb/asentiq/blob/main/CHANGELOG.md).
 
 ### Responder dudas con la norma citada
 
-Explica qué plan contable puede usar una empresa, cuándo hay que auditar y cuáles son los plazos de las cuentas. También cubre reservas, dividendos, disolución por pérdidas y libros contables, con la ley y el artículo de cada regla.
+Explica qué plan contable puede usar una empresa, cuándo hay que auditar y cuáles son los plazos de las cuentas. También cubre reservas, dividendos, disolución por pérdidas, libros contables y libros registro de autónomos, con la ley y el artículo de cada regla. Si una pregunta corresponde a otra función de Asentiq, lo indica.
 
 ### Revisar asientos contables
 
@@ -26,24 +26,48 @@ Comprueba citas y páginas, identifica cifras cuando su etiqueta, ejercicio y un
 
 Lee primero las cuentas anteriores y después revisa el cierre. Reúne el informe del gestor, las peticiones para el cliente y un solo borrador de correo. No envía mensajes ni presenta documentos.
 
+### Estimar el Impuesto sobre Sociedades
+
+A partir del resultado contable y de los ajustes confirmados, calcula la base imponible, las reservas aplicables, las bases negativas, el tipo, la cuota y los pagos a cuenta, y propone un asiento revisado con el PGC de Pymes. Solo pide los datos de financiación y capitalización cuando hacen falta. Los regímenes especiales, los grupos, las deducciones y el modelo 200 quedan para el gestor. Desde 0.5.0.
+
+### Comprobar un plan de amortización
+
+Compara cada amortización contabilizada con el máximo fiscal según el método confirmado, y tiene en cuenta activos usados, turnos, empresas de reducida dimensión y libertad de amortización. Muestra la diferencia fiscal y propone el asiento. Desde 0.6.0.
+
 ### Revisar el trimestre de un autónomo
 
-Si el autónomo tributa en estimación directa simplificada, indica el trimestre y confirma si la actividad es empresarial o profesional. Aporta un archivo CSV por libro. Asentiq resume los ingresos, gastos y bienes de inversión. Para profesionales, muestra también por separado las provisiones de fondos y los suplidos.
+Si el autónomo tributa en estimación directa simplificada, indica el trimestre y confirma si la actividad es empresarial o profesional. Aporta un archivo CSV por libro. Asentiq resume los ingresos, gastos y bienes de inversión, señala posibles duplicados y registros incompletos, y prepara un borrador de correo para pedir lo que falte.
 
-El informe señala posibles duplicados y registros incompletos. Si falta un libro, su total queda pendiente y Asentiq prepara un borrador de correo para pedir lo que falte. El gestor decide qué gastos son deducibles y qué importes lleva a la declaración. [Artículo 68 del Reglamento del IRPF](https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820#a68) · [Asentiq 0.4.1](https://github.com/dienomb/asentiq/releases/tag/v0.4.1)
+Desde 0.7.0 también calcula el **rendimiento neto** con los gastos confirmados, seguros, suministros de la vivienda, manutención y amortización, aplicando los límites anuales. No prepara el modelo 130 ni la declaración anual.
 
 ### Usar Asentiq desde distintos clientes
 
-Asentiq está disponible para Codex, Gemini CLI, Claude Code y otros asistentes, además de ChatGPT y clientes MCP. Cada cliente tiene su forma de instalación y conexión. [Consulta la guía para todos los clientes](como-usar-asentiq/).
+Asentiq está disponible para Claude (app y Claude Code), Codex, Gemini CLI, GitHub Copilot, Cursor y clientes MCP. En ChatGPT funciona con una conexión privada, solo para consultas generales y ejemplos inventados. [Consulta la guía para todos los clientes](como-usar-asentiq/).
 
 ## Lo que viene
 
-Son funciones que queremos incorporar. Todavía no están disponibles y no tienen una fecha comprometida. Esta lista irá creciendo con las necesidades del equipo y de los gestores.
+Nuestra hoja de ruta, por orden de prioridad. Nada tiene fecha comprometida. Cada punto enlaza a su issue en el repositorio de Asentiq.
 
-### Ampliar la revisión al PGC completo
+### Ahora: validar con gestores
 
-La revisión de asientos utiliza hoy el PGC de Pymes. Queremos incorporar el Plan General de Contabilidad completo y comprobar sus cuentas y movimientos.
+Antes de añadir funciones grandes, probar el cierre con un gestor real y con la exportación de un programa contable (con datos ficticios), recoger sus preguntas y preparar una forma sencilla de empezar a usarlo desde la app de Claude. También decidir qué vías pueden recibir datos reales de clientes. [#35](https://github.com/dienomb/asentiq/issues/35) · [#37](https://github.com/dienomb/asentiq/issues/37)
 
-### Ampliar la cobertura fiscal
+### Siguiente
 
-Queremos ampliar las consultas sobre el Impuesto sobre Sociedades y el IVA. El cierre ya contempla determinados tipos ordinarios de Sociedades; eso no equivale a preparar declaraciones ni a cubrir cualquier consulta fiscal.
+- **Calendario fiscal por cliente:** qué modelos presentar en un periodo y hasta cuándo, empezando por IVA y Sociedades. [#25](https://github.com/dienomb/asentiq/issues/25)
+- **Recargos por presentar tarde:** el recargo, su reducción y desde cuándo hay intereses. [#21](https://github.com/dienomb/asentiq/issues/21)
+- **Cierre de una SL completo:** unir cierre, Sociedades y amortizaciones en un solo flujo y un solo informe. [#37](https://github.com/dienomb/asentiq/issues/37)
+
+### Más adelante
+
+- **Prorrata definitiva del IVA** y regularización de bienes de inversión. [#20](https://github.com/dienomb/asentiq/issues/20)
+- **PGC completo** en asientos, normas y cierre. [#19](https://github.com/dienomb/asentiq/issues/19)
+- **Asociaciones y fundaciones** (RD 1491/2011). [#22](https://github.com/dienomb/asentiq/issues/22)
+- **Alta de cliente por prevención del blanqueo**, solo cuando esté resuelto el uso con datos reales. [#24](https://github.com/dienomb/asentiq/issues/24)
+- **Ideas:** modelos 130 y 303, y nóminas con los textos laborales que ya tenemos.
+
+## Validación {#validacion}
+
+- **Pruebas automáticas:** todas las funciones tienen pruebas con ejemplos ficticios y se ejecutan en cada cambio.
+- **Preguntas nuevas:** con preguntas que no se usaron para ajustarlo, acierta el tema y la regla en 12 de 15.
+- **Pendiente:** la revisión por un gestor real y las pruebas con exportaciones de programas contables. [#35](https://github.com/dienomb/asentiq/issues/35)
