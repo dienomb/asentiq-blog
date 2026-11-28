@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="{{ site.description | escape }}">
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
   <meta name="theme-color" content="#18372f">
-  <meta property="og:title" content="{{ site.title | escape }}">
-  <meta property="og:description" content="{{ site.description | escape }}">
+  <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
+  <meta property="og:description" content="{{ page.description | default: site.description | escape }}">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_ES">
-  <title>{{ site.title | escape }}</title>
-  <link rel="canonical" href="{{ '/' | absolute_url }}">
+  <title>{{ page.title | default: site.title | escape }}</title>
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
   <link rel="icon" type="image/svg+xml" href="{{ '/assets/favicon.svg' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
 </head>
@@ -20,8 +20,9 @@
     <header class="header">
       <a class="brand" href="{{ '/' | relative_url }}" aria-label="Asentiq, inicio">asentiq<span>.</span></a>
       <nav aria-label="Secciones">
-        <a href="#ya-disponible">Ya disponible</a>
-        <a href="#lo-que-viene">Lo que viene</a>
+        <a href="{{ '/' | relative_url }}#ya-disponible">Ya disponible</a>
+        <a href="{{ '/' | relative_url }}#lo-que-viene">Lo que viene</a>
+        <a href="{{ '/como-usar-asentiq/' | relative_url }}">Cómo usarlo</a>
       </nav>
     </header>
     <main id="contenido">
@@ -29,7 +30,7 @@
         <p class="eyebrow">El producto, en claro</p>
         <h1>Qué hace hoy.<br>Qué queremos que <em>haga.</em></h1>
         <p class="intro">Asentiq ayuda a la gestoría a responder dudas contables y preparar el cierre, con la norma citada. Aquí contamos lo que ya permite hacer y lo que queremos añadir.</p>
-        <span class="version">Funciones contrastadas con Asentiq 0.4.0 · 28 de noviembre de 2026</span>
+        <span class="version">Funciones contrastadas con Asentiq 0.4.1 · 28 de noviembre de 2026</span>
       </div>
       <div class="features">
         {{ content }}
@@ -39,9 +40,9 @@
       </aside>
     </main>
     <footer class="footer">
-      <p>Contabilidad con la norma citada.<br>Asentiq 0.4.0</p>
+      <p>Contabilidad con la norma citada.<br>Asentiq 0.4.1</p>
       <div class="footer-links">
-        <a href="https://github.com/dienomb/asentiq-blog/edit/main/index.md">Editar esta página</a>
+        <a href="https://github.com/dienomb/asentiq-blog/edit/main/{{ page.path }}">Editar esta página</a>
         <a href="https://github.com/dienomb/asentiq-blog/issues/new?title=Propuesta%20de%20funcionalidad&amp;body=Qu%C3%A9%20necesitamos%20que%20haga%20Asentiq%3A%0A%0APara%20qu%C3%A9%20nos%20servir%C3%ADa%3A%0A%0AUsa%20solo%20ejemplos%20ficticios%3B%20no%20incluyas%20datos%20de%20clientes.">Proponer una función</a>
       </div>
     </footer>

@@ -4,7 +4,7 @@ layout: default
 
 ## Ya disponible
 
-Estas funciones están implementadas en Asentiq 0.4.0. Su uso depende del asistente y de los documentos y datos que aporte el gestor.
+Estas funciones están implementadas en Asentiq 0.4.1. Su uso depende del asistente y de los documentos y datos que aporte el gestor.
 
 ### Responder dudas con la norma citada
 
@@ -32,13 +32,13 @@ Si el autónomo tributa en estimación directa simplificada, indica el trimestre
 
 El informe señala posibles duplicados y registros incompletos. Si falta un libro, su total queda pendiente y Asentiq prepara un borrador de correo para pedir lo que falte. El gestor decide qué gastos son deducibles y qué importes lleva a la declaración. [Artículo 68 del Reglamento del IRPF](https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820#a68) · [Asentiq 0.4.0](https://github.com/dienomb/asentiq/releases/tag/v0.4.0)
 
+### Usar Asentiq desde distintos clientes
+
+Asentiq está disponible para Codex, Gemini CLI, Claude Code y otros asistentes, además de ChatGPT y clientes MCP. Cada cliente tiene su forma de instalación y conexión. [Consulta la guía para todos los clientes](como-usar-asentiq/).
+
 ## Lo que viene
 
 Son funciones que queremos incorporar. Todavía no están disponibles y no tienen una fecha comprometida. Esta lista irá creciendo con las necesidades del equipo y de los gestores.
-
-### Usar Asentiq desde ChatGPT
-
-La versión para ChatGPT está preparada, pero su puesta en marcha sigue pendiente. Queremos ofrecer allí las mismas comprobaciones y fuentes.
 
 ### Ampliar la revisión al PGC completo
 
