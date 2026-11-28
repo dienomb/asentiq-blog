@@ -14,6 +14,9 @@ GitHub Pages publicará la página automáticamente.
   No prometas una fecha si no está confirmada.
 - Cuando una función esté disponible, muévela al primer apartado y actualiza la versión
   y la fecha de la cabecera en [_layouts/default.html](_layouts/default.html).
+- **Con cada versión nueva de Asentiq**, actualiza la hoja de ruta: la versión en
+  `_layouts/default.html` e `index.md`, los archivos de `como-usar-asentiq.md`, y el orden
+  de «Lo que viene» con el enlace a cada issue.
 
 Usa solo ejemplos ficticios; nunca incluyas datos de clientes.
 
