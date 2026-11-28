@@ -30,7 +30,7 @@ Hay dos formas de usar Asentiq desde ChatGPT:
 1. **Plugin privado:** descarga `asentiq-chatgpt-0.4.1.zip` e instálalo con [Plugin Creator](https://developers.openai.com/plugins/build/plugins). Incluye el motor de Asentiq. Esta modalidad necesita que ChatGPT pueda ejecutar sus scripts de Python.
 2. **GitHub Actions:** instala la skill `asentiq-chatgpt-actions` incluida en el paquete de ChatGPT y conecta la app **Github mcp actions**. La guía técnica explica la conexión y los permisos necesarios: [instalación de Asentiq](https://github.com/dienomb/asentiq/blob/main/docs/install.md#use-asentiq-from-chatgpt-through-github-actions).
 
-En la vía de Actions, los archivos se limitan a unos 37 KiB por documento y menos cuando se envían varios. Hasta completar la revisión de privacidad, utiliza solo consultas generales, datos ficticios o información no confidencial.
+La solicitud a Actions tiene un límite de 50 KiB codificados: queda un máximo aproximado de 37 KiB para un único archivo, y menos si se incluyen varios archivos u otros datos. Hasta completar la revisión de privacidad, utiliza solo consultas generales, datos ficticios o información no confidencial.
 
 ### Otros clientes compatibles con MCP
 

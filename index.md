@@ -30,7 +30,7 @@ Lee primero las cuentas anteriores y después revisa el cierre. Reúne el inform
 
 Si el autónomo tributa en estimación directa simplificada, indica el trimestre y confirma si la actividad es empresarial o profesional. Aporta un archivo CSV por libro. Asentiq resume los ingresos, gastos y bienes de inversión. Para profesionales, muestra también por separado las provisiones de fondos y los suplidos.
 
-El informe señala posibles duplicados y registros incompletos. Si falta un libro, su total queda pendiente y Asentiq prepara un borrador de correo para pedir lo que falte. El gestor decide qué gastos son deducibles y qué importes lleva a la declaración. [Artículo 68 del Reglamento del IRPF](https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820#a68) · [Asentiq 0.4.0](https://github.com/dienomb/asentiq/releases/tag/v0.4.0)
+El informe señala posibles duplicados y registros incompletos. Si falta un libro, su total queda pendiente y Asentiq prepara un borrador de correo para pedir lo que falte. El gestor decide qué gastos son deducibles y qué importes lleva a la declaración. [Artículo 68 del Reglamento del IRPF](https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820#a68) · [Asentiq 0.4.1](https://github.com/dienomb/asentiq/releases/tag/v0.4.1)
 
 ### Usar Asentiq desde distintos clientes
 
