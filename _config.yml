@@ -1,0 +1,9 @@
+title: Asentiq · Qué hace y qué viene
+description: Funciones disponibles de Asentiq y las que queremos incorporar.
+url: https://dienomb.github.io
+baseurl: /asentiq-blog
+lang: es
+markdown: kramdown
+exclude:
+  - README.md
+  - tools
