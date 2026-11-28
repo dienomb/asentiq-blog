@@ -4,7 +4,7 @@ layout: default
 
 ## Ya disponible
 
-Estas funciones están implementadas en Asentiq 0.3.1. Su uso depende del asistente y de los documentos y datos que aporte el gestor.
+Estas funciones están implementadas en Asentiq 0.4.0. Su uso depende del asistente y de los documentos y datos que aporte el gestor.
 
 ### Responder dudas con la norma citada
 
@@ -26,6 +26,12 @@ Comprueba citas y páginas, identifica cifras cuando su etiqueta, ejercicio y un
 
 Lee primero las cuentas anteriores y después revisa el cierre. Reúne el informe del gestor, las peticiones para el cliente y un solo borrador de correo. No envía mensajes ni presenta documentos.
 
+### Revisar el trimestre de un autónomo
+
+Si el autónomo tributa en estimación directa simplificada, indica el trimestre y confirma si la actividad es empresarial o profesional. Aporta un archivo CSV por libro. Asentiq resume los ingresos, gastos y bienes de inversión. Para profesionales, muestra también por separado las provisiones de fondos y los suplidos.
+
+El informe señala posibles duplicados y registros incompletos. Si falta un libro, su total queda pendiente y Asentiq prepara un borrador de correo para pedir lo que falte. El gestor decide qué gastos son deducibles y qué importes lleva a la declaración. [Artículo 68 del Reglamento del IRPF](https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820#a68) · [Asentiq 0.4.0](https://github.com/dienomb/asentiq/releases/tag/v0.4.0)
+
 ## Lo que viene
 
 Son funciones que queremos incorporar. Todavía no están disponibles y no tienen una fecha comprometida. Esta lista irá creciendo con las necesidades del equipo y de los gestores.
@@ -38,6 +44,6 @@ La versión para ChatGPT está preparada, pero su puesta en marcha sigue pendien
 
 La revisión de asientos utiliza hoy el PGC de Pymes. Queremos incorporar el Plan General de Contabilidad completo y comprobar sus cuentas y movimientos.
 
-### Cubrir más materias fiscales y de autónomos
+### Ampliar la cobertura fiscal
 
-Queremos ampliar las consultas sobre Sociedades, IVA y autónomos. El cierre ya contempla determinados tipos ordinarios de Sociedades; eso no equivale a preparar declaraciones ni a cubrir cualquier consulta fiscal.
+Queremos ampliar las consultas sobre el Impuesto sobre Sociedades y el IVA. El cierre ya contempla determinados tipos ordinarios de Sociedades; eso no equivale a preparar declaraciones ni a cubrir cualquier consulta fiscal.
