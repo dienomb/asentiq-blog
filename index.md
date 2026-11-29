@@ -4,7 +4,7 @@ layout: default
 
 ## Ya disponible
 
-Estas funciones están implementadas en Asentiq 0.7.2. Su uso depende del asistente y de los documentos y datos que aporte el gestor. Detalle de cada versión: [novedades](https://github.com/dienomb/asentiq/blob/main/CHANGELOG.md).
+Estas funciones están implementadas en Asentiq 0.11.0. Su uso depende del asistente y de los documentos y datos que aporte el gestor. Detalle de cada versión: [novedades](https://github.com/dienomb/asentiq/blob/main/CHANGELOG.md).
 
 ### Responder dudas con la norma citada
 
@@ -40,6 +40,26 @@ Si el autónomo tributa en estimación directa simplificada, indica el trimestre
 
 Desde 0.7.0 también calcula el **rendimiento neto** con los gastos confirmados, seguros, suministros de la vivienda, manutención y amortización, aplicando los límites anuales. No prepara el modelo 130 ni la declaración anual.
 
+### Consultar el calendario fiscal
+
+Indica las fechas generales de presentación del IVA y de Sociedades para las obligaciones que confirme el gestor. Cada plazo cita la norma y señala qué queda por comprobar. Desde 0.8.0.
+
+### Calcular recargos por presentar tarde
+
+Estima el recargo por presentar fuera de plazo sin requerimiento previo, comprueba si cabe la reducción e indica desde cuándo hay intereses de demora. Desde 0.9.0.
+
+### Informe de cierre de una SL
+
+Reúne en un solo informe la revisión del cierre, la estimación de Sociedades y la revisión de amortizaciones. Desde 0.10.0.
+
+### Calcular la prorrata definitiva del IVA
+
+Calcula la prorrata definitiva, compara la deducción general y la especial, y revisa los asientos de ajuste con los datos confirmados. Desde 0.11.0.
+
+### Responder siempre en español
+
+Todas las funciones responden en español, aunque la pregunta llegue en otro idioma. La [guía para gestores](https://github.com/dienomb/asentiq/blob/main/docs/guia-gestores.md) explica cómo empezar en Claude, con cinco ejemplos por función. Desde 0.7.3.
+
 ### Usar Asentiq desde distintos clientes
 
 Asentiq está disponible para Claude (app y Claude Code), Codex, Gemini CLI, GitHub Copilot, Cursor y clientes MCP. En ChatGPT funciona con una conexión privada, solo para consultas generales y ejemplos inventados. [Consulta la guía para todos los clientes](como-usar-asentiq/).
@@ -48,26 +68,33 @@ Asentiq está disponible para Claude (app y Claude Code), Codex, Gemini CLI, Git
 
 Nuestra hoja de ruta, por orden de prioridad. Nada tiene fecha comprometida. Cada punto enlaza a su issue en el repositorio de Asentiq.
 
-### Ahora: validar con gestores
+### Ahora: piloto con una gestoría real
 
-Antes de añadir funciones grandes, probar el cierre con un gestor real y con la exportación de un programa contable (con datos ficticios), recoger sus preguntas y preparar una forma sencilla de empezar a usarlo desde la app de Claude. También decidir qué vías pueden recibir datos reales de clientes. [#35](https://github.com/dienomb/asentiq/issues/35) · [#37](https://github.com/dienomb/asentiq/issues/37)
+Es el paso clave antes de construir más. Consiste en probar Asentiq con un gestor de verdad y con la exportación de su programa contable (con datos ficticios), recoger sus preguntas y lo que echa en falta, y decidir qué vías pueden recibir datos reales de clientes. [#35](https://github.com/dienomb/asentiq/issues/35) · [#37](https://github.com/dienomb/asentiq/issues/37)
 
-### Siguiente
+### La gran apuesta: facturas automáticas que aprenden
 
-- **Calendario fiscal por cliente:** qué modelos presentar en un periodo y hasta cuándo, empezando por IVA y Sociedades. [#25](https://github.com/dienomb/asentiq/issues/25)
-- **Recargos por presentar tarde:** el recargo, su reducción y desde cuándo hay intereses. [#21](https://github.com/dienomb/asentiq/issues/21)
-- **Cierre de una SL completo:** unir cierre, Sociedades y amortizaciones en un solo flujo y un solo informe. [#37](https://github.com/dienomb/asentiq/issues/37)
+El cliente manda sus facturas por correo. Asentiq detecta de qué cliente son, las guarda, las lee y propone el asiento **con su razonamiento legal**. El gestor confirma o corrige, y cada corrección se guarda como una regla de ese cliente o proveedor («este proveedor va a la 628»), así que la próxima vez lo propone bien. Después se exporta a A3, Sage o Holded. Está pensado ya para la factura electrónica obligatoria. [#47](https://github.com/dienomb/asentiq/issues/47)
+
+### Después: panel del cliente y asistente de consultas
+
+Con las facturas contabilizadas llegan dos cosas:
+
+- **Un panel** para que el cliente vea cómo va su negocio: ingresos, gastos y beneficio frente al año anterior, y los próximos pagos de impuestos.
+- **Un asistente con IA** para las consultas del gestor («¿qué clientes tienen el margen bajando?») y del cliente («¿me puedo permitir contratar?»).
+
+Las decisiones fiscales pasan siempre por el gestor. Se empezaría con un informe mensual en PDF, sin hosting. [#48](https://github.com/dienomb/asentiq/issues/48)
 
 ### Más adelante
 
-- **Prorrata definitiva del IVA** y regularización de bienes de inversión. [#20](https://github.com/dienomb/asentiq/issues/20)
 - **PGC completo** en asientos, normas y cierre. [#19](https://github.com/dienomb/asentiq/issues/19)
 - **Asociaciones y fundaciones** (RD 1491/2011). [#22](https://github.com/dienomb/asentiq/issues/22)
-- **Alta de cliente por prevención del blanqueo**, solo cuando esté resuelto el uso con datos reales. [#24](https://github.com/dienomb/asentiq/issues/24)
-- **Ideas:** modelos 130 y 303, y nóminas con los textos laborales que ya tenemos.
+- **Alta de cliente por prevención del blanqueo**, cuando esté resuelto el uso con datos reales. [#24](https://github.com/dienomb/asentiq/issues/24)
+- **Ideas:** modelos 130 y 303 completos, y nóminas con los textos laborales que ya tenemos.
 
 ## Validación {#validacion}
 
-- **Pruebas automáticas:** todas las funciones tienen pruebas con ejemplos ficticios y se ejecutan en cada cambio.
-- **Preguntas nuevas:** con preguntas que no se usaron para ajustarlo, acierta el tema y la regla en 12 de 15.
+- **Pruebas automáticas:** todas las funciones tienen pruebas con ejemplos ficticios, que se ejecutan en cada cambio.
+- **Preguntas nuevas:** con preguntas que no se usaron para ajustarlo, acierta el tema y la regla en 12 de cada 15.
+- **Evaluaciones con asistentes reales:** ya hay una validación con un modelo real en Codex CLI; Claude Code tiene las pruebas preparadas.
 - **Pendiente:** la revisión por un gestor real y las pruebas con exportaciones de programas contables. [#35](https://github.com/dienomb/asentiq/issues/35)
