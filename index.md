@@ -62,19 +62,19 @@ Todas las funciones responden en español, aunque la pregunta llegue en otro idi
 
 ### Usar Asentiq desde distintos clientes
 
-Asentiq está disponible para Claude (app y Claude Code), Codex, Gemini CLI, GitHub Copilot, Cursor y clientes MCP. En ChatGPT funciona con una conexión privada, solo para consultas generales y ejemplos inventados. [Consulta la guía para todos los clientes](como-usar-asentiq/).
+Asentiq está disponible para Claude (app y Claude Code), Codex, Gemini CLI, GitHub Copilot, Cursor y clientes MCP. La conexión privada con ChatGPT está en pruebas y se limita a consultas generales y ejemplos inventados. [Consulta la guía para todos los clientes](como-usar-asentiq/).
 
 ## Lo que viene
 
 Nuestra hoja de ruta, por orden de prioridad. Nada tiene fecha comprometida. Cada punto enlaza a su issue en el repositorio de Asentiq.
 
-### Ahora: piloto con una gestoría real
+### Ahora: definir el mínimo útil para una gestoría
 
-Es el paso clave antes de construir más. Consiste en probar Asentiq con un gestor de verdad y con la exportación de su programa contable (con datos ficticios), recoger sus preguntas y lo que echa en falta, y decidir qué vías pueden recibir datos reales de clientes. [#35](https://github.com/dienomb/asentiq/issues/35) · [#37](https://github.com/dienomb/asentiq/issues/37)
+Queremos saber qué facturas reciben las gestorías, qué comprueban y a qué programa llevan los asientos. Ya se puede probar con datos ficticios el recorrido desde una factura Facturae hasta su asiento revisado y las comprobaciones del trimestre. El piloto profesional llega después de definir ese mínimo, verificarlo y preparar el acceso del gestor al paquete. [#37](https://github.com/dienomb/asentiq/issues/37) · [#47](https://github.com/dienomb/asentiq/issues/47)
 
-### La gran apuesta: facturas automáticas que aprenden
+### Decisión pendiente: complemento o aplicación propia
 
-El cliente manda sus facturas por correo. Asentiq detecta de qué cliente son, las guarda, las lee y propone el asiento **con su razonamiento legal**. El gestor confirma o corrige, y cada corrección se guarda como una regla de ese cliente o proveedor («este proveedor va a la 628»), así que la próxima vez lo propone bien. Después se exporta a A3, Sage o Holded. Está pensado ya para la factura electrónica obligatoria. [#47](https://github.com/dienomb/asentiq/issues/47)
+La elección depende de cómo trabajen las gestorías, qué instalación puedan usar y cómo deban tratarse los datos. Se decidirá con la información del trabajo previo al piloto. [#37](https://github.com/dienomb/asentiq/issues/37)
 
 ### Después: panel del cliente y asistente de consultas
 
@@ -87,7 +87,8 @@ Las decisiones fiscales pasan siempre por el gestor. Se empezaría con un inform
 
 ### Más adelante
 
-- **PGC completo** en asientos, normas y cierre. [#19](https://github.com/dienomb/asentiq/issues/19)
+- **Conciliación bancaria.** Explorar cómo cotejar movimientos del banco y apuntes contables, dejando las diferencias a revisión. [#49](https://github.com/dienomb/asentiq/issues/49)
+- **Control horario.** Valorar si ayuda a un número suficiente de gestorías y qué parte del proceso resulta comprobable. [#50](https://github.com/dienomb/asentiq/issues/50)
 - **Asociaciones y fundaciones** (RD 1491/2011). [#22](https://github.com/dienomb/asentiq/issues/22)
 - **Alta de cliente por prevención del blanqueo**, cuando esté resuelto el uso con datos reales. [#24](https://github.com/dienomb/asentiq/issues/24)
 - **Ideas:** modelos 130 y 303 completos, y nóminas con los textos laborales que ya tenemos.
@@ -97,4 +98,4 @@ Las decisiones fiscales pasan siempre por el gestor. Se empezaría con un inform
 - **Pruebas automáticas:** todas las funciones tienen pruebas con ejemplos ficticios, que se ejecutan en cada cambio.
 - **Preguntas nuevas:** con preguntas que no se usaron para ajustarlo, acierta el tema y la regla en 12 de cada 15.
 - **Evaluaciones con asistentes reales:** ya hay una validación con un modelo real en Codex CLI; Claude Code tiene las pruebas preparadas.
-- **Pendiente:** la revisión por un gestor real y las pruebas con exportaciones de programas contables. [#35](https://github.com/dienomb/asentiq/issues/35)
+- **Pendiente:** la revisión por un gestor real y las pruebas con exportaciones de programas contables. [#37](https://github.com/dienomb/asentiq/issues/37)
