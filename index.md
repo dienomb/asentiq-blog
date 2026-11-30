@@ -66,32 +66,11 @@ Asentiq está disponible para Claude (app y Claude Code), Codex, Gemini CLI, Git
 
 ## Lo que viene
 
-Nuestra hoja de ruta, por orden de prioridad. Nada tiene fecha comprometida. Cada punto enlaza a su issue en el repositorio de Asentiq.
+Por orden de prioridad y sin fechas comprometidas.
 
-### Ahora: definir el mínimo útil para una gestoría
-
-Queremos saber qué facturas reciben las gestorías, qué comprueban y a qué programa llevan los asientos. Ya se puede probar con datos ficticios el recorrido desde una factura Facturae hasta su asiento revisado y las comprobaciones del trimestre. El piloto profesional llega después de definir ese mínimo, verificarlo y preparar el acceso del gestor al paquete. [#37](https://github.com/dienomb/asentiq/issues/37) · [#47](https://github.com/dienomb/asentiq/issues/47)
-
-### Decisión pendiente: complemento o aplicación propia
-
-La elección depende de cómo trabajen las gestorías, qué instalación puedan usar y cómo deban tratarse los datos. Se decidirá con la información del trabajo previo al piloto. [#37](https://github.com/dienomb/asentiq/issues/37)
-
-### Después: panel del cliente y asistente de consultas
-
-Con las facturas contabilizadas llegan dos cosas:
-
-- **Un panel** para que el cliente vea cómo va su negocio: ingresos, gastos y beneficio frente al año anterior, y los próximos pagos de impuestos.
-- **Un asistente con IA** para las consultas del gestor («¿qué clientes tienen el margen bajando?») y del cliente («¿me puedo permitir contratar?»).
-
-Las decisiones fiscales pasan siempre por el gestor. Se empezaría con un informe mensual en PDF, sin hosting. [#48](https://github.com/dienomb/asentiq/issues/48)
-
-### Más adelante
-
-- **Conciliación bancaria.** Explorar cómo cotejar movimientos del banco y apuntes contables, dejando las diferencias a revisión. [#49](https://github.com/dienomb/asentiq/issues/49)
-- **Control horario.** Valorar si ayuda a un número suficiente de gestorías y qué parte del proceso resulta comprobable. [#50](https://github.com/dienomb/asentiq/issues/50)
-- **Asociaciones y fundaciones** (RD 1491/2011). [#22](https://github.com/dienomb/asentiq/issues/22)
-- **Alta de cliente por prevención del blanqueo**, cuando esté resuelto el uso con datos reales. [#24](https://github.com/dienomb/asentiq/issues/24)
-- **Ideas:** modelos 130 y 303 completos, y nóminas con los textos laborales que ya tenemos.
+- **Ahora:** junto con gestorías, definir lo mínimo que hace falta para pasar de las facturas recibidas a asientos revisados. Ya se puede probar con datos ficticios.
+- **Después:** que el cliente vea de forma sencilla cómo va su negocio, y que el gestor tenga ayuda para sus consultas. Las decisiones fiscales siguen siendo del gestor.
+- **Más adelante:** otras tareas habituales de la gestoría, según lo útiles que resulten.
 
 ## Validación {#validacion}
 
